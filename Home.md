@@ -22,5 +22,20 @@ else:
     print("CUDA is not available.")
 ```
 
+### 关于 ModuleNotFoundError: No module named 'pwd'
+
+首先，创建 pwd.py 文件，内容如下
+```pwd.py
+from os import * 
+from pwd import * 
+
+def get_username():
+    return getpwuid(getuid())[0]
+```
+然后，将 pwd.py 文件拷贝到 Python安装路径/Lib/ 下，  
+也可能是这个位置（Lib那个目录，可能不一样）：https://blog.csdn.net/good_good_study5/article/details/136977435
+![image](https://github.com/user-attachments/assets/6b9f19ac-b342-4cea-a35a-39721194915d)
+
+
 ### 如仍未运行起来
 可以通过    python   ./webui.py   单独运行界面文件，或者安装streamlit,然后  streamlit run webui.py运行界面文件
