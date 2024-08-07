@@ -1,3 +1,6 @@
+# 说明[Langchain-Chatchat](https://github.com/chatchat-space/Langchain-Chatchat)说明
+https://github.com/chatchat-space/Langchain-Chatchat/wiki/%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83%E9%83%A8%E7%BD%B2#docker-%E9%83%A8%E7%BD%B2
+
 # 基础环境准备
 ## 安装python
 
@@ -40,3 +43,6 @@ def get_username():
 
 ### 如仍未运行起来
 可以通过    python   ./webui.py   单独运行界面文件，或者安装streamlit,然后  streamlit run webui.py运行界面文件
+
+### docker移动虚拟盘文件
+https://www.cnblogs.com/aquester/p/18192081
