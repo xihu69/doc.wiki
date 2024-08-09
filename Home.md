@@ -8,8 +8,16 @@ https://github.com/chatchat-space/Langchain-Chatchat/wiki/%E5%BC%80%E5%8F%91%E7%
 ## 更新n卡驱动
 https://www.nvidia.cn/geforce/drivers/
 
+```bash
+# 查看版本：
+nvidia-smi
+```
 ## 安装n卡驱动对应cuda
 https://developer.nvidia.com/cuda-downloads
+```bash
+# 查看cuda Toolkit版本
+nvcc -V
+```
 
 ## 安装pytorch
 https://pytorch.org/get-started/locally/
