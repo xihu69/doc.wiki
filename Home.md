@@ -23,8 +23,10 @@ nvcc -V
 https://pytorch.org/get-started/locally/  
 **注意：官方最新版本pyTorch可能不兼容，最好用稍老一点的pyTorch**
 ```bash 
-# 示例安装CUDA 12.1对应的低版本pyTorch
-install pytorch==2.1.2 torchvision==0.16.2 torchaudio==2.1.2 pytorch-cuda=12.1 -c pytorch -c nvidia
+# 示例conda安装CUDA 12.1对应的低版本pyTorch
+conda install pytorch==2.1.2 torchvision==0.16.2 torchaudio==2.1.2 pytorch-cuda=12.1 -c pytorch -c nvidia
+# 示例pip安装CUDA 12.1对应的低版本pyTorch
+pip install torch==2.1.2 torchvision==0.16.2 torchaudio==2.1.2 --index-url https://download.pytorch.org/whl/cu121
 
 # 卸载pyTorch
 pip uninstall torch torchvision torchaudio 
