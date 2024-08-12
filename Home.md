@@ -41,7 +41,7 @@ https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install
 nvidia-ctk --version
 ## NVIDIA Container Toolkit CLI version 1.16.1
 ```
-添加docker配置
+## 添加docker配置
 ```json
 "runtimes": {
     "nvidia": {
