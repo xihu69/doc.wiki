@@ -20,13 +20,19 @@ nvcc -V
 ```
 
 ## 安装pytorch
-https://pytorch.org/get-started/locally/
+https://pytorch.org/get-started/locally/  
+**注意：官方最新版本pyTorch可能不兼容，最好用稍老一点的pyTorch**
+```bash 
+# 卸载pyTorch
+pip uninstall torch torchvision torchaudio 
+```
 
 # 问题
 ### pytorch安装检测
 ```py
 import torch  
-  
+
+print(torch.__version__)
 if torch.cuda.is_available():  
     print("CUDA is available.")  
 else:  
