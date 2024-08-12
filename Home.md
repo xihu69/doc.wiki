@@ -17,6 +17,9 @@ https://developer.nvidia.com/cuda-downloads
 ```bash
 # 查看cuda Toolkit版本
 nvcc -V
+
+# linux下查看nvidia-container-toolkit的版本
+nvidia-ctk --version
 ```
 
 ## 安装pytorch
