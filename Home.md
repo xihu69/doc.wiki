@@ -33,10 +33,13 @@ pip install torch==2.1.2 torchvision==0.16.2 torchaudio==2.1.2 --index-url https
 pip uninstall torch torchvision torchaudio 
 ```
 # docker中运行
+> https://github.com/chatchat-space/Langchain-Chatchat/blob/master/docs/install/README_docker.md#2-%E5%AE%89%E8%A3%85-nvidia-container-toolkit
 ## 安装docker显卡连接工具包
+https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html
 ```bash
 # linux下查看nvidia-container-toolkit的版本
 nvidia-ctk --version
+## NVIDIA Container Toolkit CLI version 1.16.1
 ```
 添加docker配置
 ```json
