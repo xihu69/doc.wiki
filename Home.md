@@ -18,8 +18,6 @@ https://developer.nvidia.com/cuda-downloads
 # 查看cuda Toolkit版本
 nvcc -V
 
-# linux下查看nvidia-container-toolkit的版本
-nvidia-ctk --version
 ```
 
 ## 安装pytorch
@@ -34,6 +32,22 @@ pip install torch==2.1.2 torchvision==0.16.2 torchaudio==2.1.2 --index-url https
 # 卸载pyTorch
 pip uninstall torch torchvision torchaudio 
 ```
+# docker中运行
+## 安装docker显卡连接工具包
+```bash
+# linux下查看nvidia-container-toolkit的版本
+nvidia-ctk --version
+```
+添加docker配置
+```json
+"runtimes": {
+    "nvidia": {
+      "args": [],
+      "path": "nvidia-container-runtime"
+    }
+  }
+```
+![image](https://github.com/user-attachments/assets/74b76ffd-c0b4-4a34-9fef-80416e1dcb4c)
 
 # 问题
 ### pytorch安装检测
